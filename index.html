@@ -206,7 +206,7 @@ mapa.createPane('carteles').style.zIndex=570;
 mapa.createPane('globos').style.zIndex=580;  // los pines de lugares (600) quedan por encima
 const lienzoCaminos = L.canvas({pane:'caminos'}), lienzoFranja = L.canvas({pane:'franja'});
 
-const baseDibujado = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_nolabels/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:19,attribution:'© OpenStreetMap · © CARTO'});
+const baseDibujado = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© colaboradores de OpenStreetMap'});
 const baseSatelite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Imagen © Esri, Maxar, Earthstar Geographics · Datos © OpenStreetMap'});
 let satelite=false;
 baseDibujado.addTo(mapa);
